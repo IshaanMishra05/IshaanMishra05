@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1019"/><stop offset=".6" stop-color="#171329"/><stop offset="1" stop-color="#251746"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#d8b4fe"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#a78bfa" stroke-opacity=".08"/></pattern>
+<radialGradient id="glow"><stop stop-color="#7c3aed" stop-opacity=".25"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/><ellipse cx="1000" cy="140" rx="300" ry="145" fill="url(#glow)"/>
+<g fill="none" stroke="#a78bfa" stroke-width="1.5" opacity=".45"><path d="M1200 44H1080L1030 94H962L925 131H865"/><path d="M1200 80H1110L1055 135H1005L970 170H905"/><path d="M1200 244H1090L1040 194H980L950 224H850"/><path d="M1200 270H1050L1015 235H985"/><path d="M0 250H34L54 230"/></g>
+<g fill="#c4b5fd"><circle cx="865" cy="131" r="3"/><circle cx="905" cy="170" r="3"/><circle cx="850" cy="224" r="3"/><circle cx="985" cy="235" r="3"/></g>
+<g transform="translate(1000 150)" fill="none" stroke="#a78bfa"><rect x="-50" y="-50" width="100" height="100" rx="15" stroke-opacity=".65"/><rect x="-39" y="-39" width="78" height="78" rx="10" stroke-opacity=".25"/><path d="M-14 -15L-30 0L-14 15M14 -15L30 0L14 15M7 -23L-7 23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="60" y="49" width="34" height="4" rx="2" fill="url(#accent)"/>
+<text x="106" y="55" font-family="monospace" font-size="13" letter-spacing="3" fill="#c4b5fd">SOFTWARE ENGINEERING / PORTFOLIO</text>
+<text x="60" y="137" font-family="Arial, sans-serif" font-weight="700" font-size="66" letter-spacing="-2" fill="#f5f3ff">Ishaan Mishra</text>
+<text x="64" y="181" font-family="monospace" font-size="20" fill="#c4b5fd">Backend Engineering · Applied AI · Software Systems</text>
+<path d="M64 210H755" stroke="#a78bfa" stroke-opacity=".25"/>
+<text x="64" y="242" font-family="monospace" font-size="15" fill="#a1a1b5">&gt; Building reliable systems. Engineering intelligent solutions.</text>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#8b5cf6" stroke-opacity=".45"/>
+</svg>
